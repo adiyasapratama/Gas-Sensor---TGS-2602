@@ -1,1 +1,1 @@
-# Gas-Sensor---TGS-2602
+# Gas-Sensor - TGS-2602
